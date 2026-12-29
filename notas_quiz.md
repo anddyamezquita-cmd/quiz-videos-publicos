@@ -4,5 +4,5 @@
 - Siempre con voz narrada (Piper es_MX-claude) y "Dato curioso".
 - Revisar que la miniatura tampoco delate la respuesta.
 - El vídeo debe empezar con la miniatura como primer fotograma (1–2 s con un sonido de entrada), para que la vista previa y el fotograma inicial coincidan con la miniatura.
-- No enviar la miniatura por separado: ya va como primer fotograma del vídeo.
+- Al avisar de cada vídeo publicado, enviar su miniatura (jpg) para que el usuario la ponga a mano en YouTube Studio.
 - Avisos de subidas y programaciones: muy cortos (una línea con el enlace). Sin tablas ni resúmenes largos, y sin enviar los vídeos salvo que lo pida.
